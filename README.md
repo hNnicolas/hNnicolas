@@ -9,7 +9,6 @@
 I help small businesses and agencies save time on repetitive work.
 
 [![Vertex Studio](https://img.shields.io/badge/Vertex%20Studio-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://vertex-studio-eight.vercel.app/)
-[![Portfolio](https://img.shields.io/badge/Portfolio-111111?style=for-the-badge&logo=vercel&logoColor=white)](https://new-portfolio-nu-roan.vercel.app/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/huang-nicolas)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:dev@contact-hnicolas.fr)
 
