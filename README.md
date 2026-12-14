@@ -84,6 +84,29 @@ Education: Concepteur Développeur Logiciel (Bac+3, OpenClassrooms) · Master Ex
 
 <div align="center">
 
+GitHub Analytics
+
+<div align="center">
+
+<img  height="180"  src="https://github-readme-stats.vercel.app/api?username=hNnicolas&show_icons=true&hide_border=true&count_private=true&include_all_commits=true&bg_color=0D1117&title_color=6EDC9B&icon_color=2F855A&text_color=C9D1D9&ring_color=6EDC9B"  alt="Nicolas's GitHub statistics" />
+
+<img  height="180"  src="https://github-readme-stats.vercel.app/api/top-langs/?username=hNnicolas&layout=compact&langs_count=8&hide_border=true&bg_color=0D1117&title_color=6EDC9B&text_color=C9D1D9"  alt="Most used programming languages" />
+
+  <br/>
+
+<img  width="75%"  src="https://streak-stats.demolab.com?user=hNnicolas&hide_border=true&background=0D1117&ring=6EDC9B&fire=2F855A&currStreakLabel=6EDC9B&sideLabels=C9D1D9&dates=8B949E&currStreakNum=FFFFFF&sideNums=FFFFFF"  alt="GitHub contribution streak" />
+
+</div>
+
+
+</div>
+
+<div align="center">
+
+</div>
+
+---
+
 **Got a task that takes your team too long?**
 Send me a message and we'll talk it through for 30 minutes, no strings attached.
 
