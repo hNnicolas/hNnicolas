@@ -42,7 +42,7 @@ Today I'm a fullstack & AI integration developer at Pause-Com, and I'm doing a M
 
 | Project | What it is | Stack |
 |---|---|---|
-| [CodeBloom](https://github.com/hNnicolas/codebloom) | Mobile app to learn coding, one short lesson at a time | TypeScript |
+| [CodeBloom](https://codebloom-steel.vercel.app/) | Mobile app to learn coding, one short lesson at a time | TypeScript |
 | [Snow Run](https://github.com/hNnicolas/snow-run) | Endless runner game in the browser | TypeScript |
 | [Vertex Studio](https://github.com/hNnicolas/vertexstudio) | My freelance studio website | Next.js |
 | [Trick or Sheet](https://github.com/hNnicolas/Threejs-3D-Halloween2026) | A haunted Halloween night in 3D, made for the Three.js Journey Halloween 2026 challenge | Three.js |
