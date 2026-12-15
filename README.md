@@ -1,14 +1,15 @@
 <div align="center">
 
-<img src="banner_nicolas_huang.png" alt="Nicolas Huang banner" width="100%"/>
+<a href="https://nuvora-studio.fr"><img src="nuvora-banner.svg" alt="NUVORA — Build smarter. Move faster." width="100%"/></a>
 
 # Hi, I'm Nicolas 👋
 
-**Web developer & automation** · Paris · FR · EN · 日本語
+**Founder of [NUVORA](https://nuvora-studio.fr)**, an AI, automation & digital innovation studio · Paris · FR · EN · 日本語
 
-I help small businesses and agencies save time on repetitive work.
+I help businesses save time on repetitive work, and turn ideas into fast, reliable products.
 
-[![Vertex Studio](https://img.shields.io/badge/Vertex%20Studio-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://vertex-studio-eight.vercel.app/)
+[![NUVORA](https://img.shields.io/badge/NUVORA-nuvora--studio.fr-287BFF?style=for-the-badge&labelColor=050816)](https://nuvora-studio.fr)
+[![Start a project](https://img.shields.io/badge/Start%20a%20project-→-29E0C5?style=for-the-badge&labelColor=050816)](https://nuvora-studio.fr/en/demarrer)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/huang-nicolas)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:dev@contact-hnicolas.fr)
 
@@ -22,14 +23,16 @@ This year I automated a task that used to take a full week. It now takes a few h
 
 I didn't start in tech. I spent nearly 14 years at Mariage Frères, then worked in restaurants in Paris and Tokyo. It taught me to listen before suggesting anything, to stay calm when things go wrong, and to stick around after launch.
 
-Today I'm a fullstack & AI integration developer at Pause-Com, and I'm doing a Master's in software engineering (AI integration track) at Ynov Campus.
+Today I run **NUVORA**, I'm a fullstack & AI integration developer at Pause-Com, and I'm doing a Master's in software engineering (AI integration track) at Ynov Campus.
 
-### What I build
+### What NUVORA builds
 
-- **Automations** — n8n, APIs, custom scripts that take repetitive work off your plate
-- **AI assistants & agents** — connected to the tools you already use (mail, Instagram, CRM, docs)
-- **Web apps & SaaS** — Next.js, React, Node.js, TypeScript, Python
-- **3D & interactive websites** — Three.js, WebGL, shaders
+| Practice | Promise | What it covers |
+|---|---|---|
+| **AI & Automation** | *Make your business work smarter.* | Process automation, AI agents, OpenAI & Mistral integration, CRM, WhatsApp, Instagram and email automation, n8n, APIs |
+| **Web & Software** | *Digital products built for performance.* | Websites, web & mobile apps, SaaS platforms, APIs, business dashboards |
+| **Digital Products** | *From idea to scalable product.* | SaaS design, MVPs, custom business tools, B2B solutions, rapid prototyping |
+| **Creative & 3D** | *Create experiences beyond the ordinary.* | Three.js, WebGL, React Three Fiber, product configurators, immersive experiences |
 
 ### A few results
 
@@ -37,13 +40,13 @@ Today I'm a fullstack & AI integration developer at Pause-Com, and I'm doing a M
 - An assistant that answers Instagram messages for a Paris bridal makeup artist, in French and Japanese
 - An in-house tool that writes replies to customer reviews for 40+ restaurants and hotels
 
-### Side projects
+### Projects
 
 | Project | What it is | Stack |
 |---|---|---|
+| [NUVORA](https://nuvora-studio.fr) | My studio website, in French, English and Japanese, with a 3-step project form | Next.js · TypeScript · Three.js |
 | [CodeBloom](https://codebloom-steel.vercel.app/) | Mobile app to learn coding, one short lesson at a time | TypeScript |
-| [Snow Run](https://codebloom-steel.vercel.app/) | Endless runner game in the browser | TypeScript |
-| [Vertex Studio](https://vertex-studio-eight.vercel.app/) | My freelance studio website | Next.js |
+| [Snow Run](https://snow-run-six.vercel.app/) | Endless runner game in the browser | TypeScript |
 | [Trick or Sheet](https://trick-or-sheet.vercel.app/) | A haunted Halloween night in 3D, made for the Three.js Journey Halloween 2026 challenge | Three.js |
 
 ### Stack
@@ -83,31 +86,19 @@ Education: Concepteur Développeur Logiciel (Bac+3, OpenClassrooms) · Master Ex
 
 <div align="center">
 
-GitHub Analytics
+### GitHub Analytics
 
-<div align="center">
+<img height="180" src="https://github-readme-stats.vercel.app/api?username=hNnicolas&show_icons=true&hide_border=true&count_private=true&include_all_commits=true&bg_color=050816&title_color=29E0C5&icon_color=287BFF&text_color=C9D1D9&ring_color=773BFA" alt="Nicolas's GitHub statistics" />
+<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=hNnicolas&layout=compact&langs_count=8&hide_border=true&bg_color=050816&title_color=29E0C5&text_color=C9D1D9" alt="Most used programming languages" />
 
-<img  height="180"  src="https://github-readme-stats.vercel.app/api?username=hNnicolas&show_icons=true&hide_border=true&count_private=true&include_all_commits=true&bg_color=0D1117&title_color=6EDC9B&icon_color=2F855A&text_color=C9D1D9&ring_color=6EDC9B"  alt="Nicolas's GitHub statistics" />
-
-<img  height="180"  src="https://github-readme-stats.vercel.app/api/top-langs/?username=hNnicolas&layout=compact&langs_count=8&hide_border=true&bg_color=0D1117&title_color=6EDC9B&text_color=C9D1D9"  alt="Most used programming languages" />
-
-  <br/>
-
-<img  width="75%"  src="https://streak-stats.demolab.com?user=hNnicolas&hide_border=true&background=0D1117&ring=6EDC9B&fire=2F855A&currStreakLabel=6EDC9B&sideLabels=C9D1D9&dates=8B949E&currStreakNum=FFFFFF&sideNums=FFFFFF"  alt="GitHub contribution streak" />
-
-</div>
-
-
-</div>
-
-<div align="center">
-
-</div>
+<img width="75%" src="https://streak-stats.demolab.com?user=hNnicolas&hide_border=true&background=050816&ring=287BFF&fire=773BFA&currStreakLabel=29E0C5&sideLabels=C9D1D9&dates=8B949E&currStreakNum=FFFFFF&sideNums=FFFFFF" alt="GitHub contribution streak" />
 
 ---
 
-**Got a task that takes your team too long?**
-Send me a message and we'll talk it through for 30 minutes, no strings attached.
+**Got a task that takes your team too long, or a product idea to launch?**
+Tell us about it in a few lines: reply within 24 hours, first 30-minute call free.
+
+[**Start a project on nuvora-studio.fr →**](https://nuvora-studio.fr/en/demarrer)
 
 [dev@contact-hnicolas.fr](mailto:dev@contact-hnicolas.fr) · [LinkedIn](https://www.linkedin.com/in/huang-nicolas)
 

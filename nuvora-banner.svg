@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 360" role="img" aria-label="NUVORA — Build smarter. Move faster.">
+<defs>
+<linearGradient id="g" gradientUnits="userSpaceOnUse" x1="10" y1="54" x2="54" y2="10"><stop offset="0" stop-color="#29E0C5"/><stop offset=".5" stop-color="#287BFF"/><stop offset="1" stop-color="#773BFA"/></linearGradient>
+<linearGradient id="line" x1="0" x2="1"><stop offset="0" stop-color="#29E0C5" stop-opacity="0"/><stop offset=".35" stop-color="#29E0C5" stop-opacity=".35"/><stop offset=".7" stop-color="#287BFF" stop-opacity=".35"/><stop offset="1" stop-color="#773BFA" stop-opacity="0"/></linearGradient>
+<linearGradient id="sig" x1="0" x2="1"><stop offset="0" stop-color="#29E0C5"/><stop offset=".5" stop-color="#287BFF"/><stop offset="1" stop-color="#9b74ff"/></linearGradient>
+<radialGradient id="glowA" cx="1" cy="0" r="1"><stop offset="0" stop-color="#287BFF" stop-opacity=".35"/><stop offset="1" stop-color="#287BFF" stop-opacity="0"/></radialGradient>
+<radialGradient id="glowB" cx="0" cy="1" r="1"><stop offset="0" stop-color="#29E0C5" stop-opacity=".18"/><stop offset="1" stop-color="#29E0C5" stop-opacity="0"/></radialGradient>
+<pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#F5F7FF" stroke-opacity=".05"/></pattern>
+</defs>
+<rect width="1280" height="360" rx="24" fill="#050816"/>
+<rect width="1280" height="360" rx="24" fill="url(#grid)"/>
+<rect width="1280" height="360" rx="24" fill="url(#glowA)"/>
+<rect width="1280" height="360" rx="24" fill="url(#glowB)"/>
+<path d="M-20 300 C 260 300 380 200 640 220 S 1040 320 1300 270" fill="none" stroke="url(#line)" stroke-width="1.5"/>
+<path d="M-20 60 C 300 60 420 150 760 120 S 1100 40 1300 80" fill="none" stroke="url(#line)" stroke-width="1.5"/>
+<path d="M560 360 C 700 260 900 260 1300 180" fill="none" stroke="url(#line)" stroke-width="1.5"/>
+<circle cx="1160" cy="236" r="4" fill="#29E0C5"/><circle cx="1040" cy="64" r="3.5" fill="#773BFA"/><circle cx="1210" cy="148" r="3" fill="#287BFF"/>
+<g transform="translate(96 100) scale(2.5)"><path d="M14 40V27c0-6.4 7.6-10.3 11.6-4.4L38.4 41.4c4 5.9 11.6 2 11.6-4.4V24" fill="none" stroke="url(#g)" stroke-width="8.5" stroke-linecap="round" stroke-linejoin="round"/><circle cx="14" cy="50.5" r="3.8" fill="url(#g)"/><circle cx="50" cy="13.5" r="3.8" fill="url(#g)"/></g>
+<g transform="translate(300 112) scale(1.6111111111111112)" fill="#F5F7FF"><path d="M0 36V0h6l16.5 24.5V0H28v36h-6L5.5 11.5V36Z"/><path d="M76 0h6l8 26.18L98 0h6L93 36h-6Z"/><path d="M172 22h6.5l9.5 14h-6.5Z"/><path d="M209 0h6l11 36h-6l-2.44-8h-11.12L204 36h-6Zm3 9.82L208.28 22h7.44Z"/><g fill="none" stroke="#F5F7FF" stroke-width="5.6"><path d="M40.8 0v22a11.2 11.2 0 0 0 22.4 0V0"/><path d="M162.8 36V2.8H175a9.6 9.6 0 0 1 0 19.2h-12.2"/><circle cx="132" cy="18" r="15.2"/></g></g>
+<text x="302" y="218" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="20" letter-spacing="7" fill="url(#sig)">BUILD SMARTER. MOVE FASTER.</text>
+<text x="302" y="262" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="22" fill="#9aa3c7">AI · Automation · Web &amp; Software · Digital Products · 3D — Paris</text>
+</svg>
