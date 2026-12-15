@@ -100,6 +100,4 @@ Tell us about it in a few lines: reply within 24 hours, first 30-minute call fre
 
 [**Start a project on nuvora-studio.fr →**](https://nuvora-studio.fr/en/demarrer)
 
-[dev@contact-hnicolas.fr](mailto:dev@contact-hnicolas.fr) · [LinkedIn](https://www.linkedin.com/in/huang-nicolas)
-
 </div>
