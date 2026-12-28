@@ -88,9 +88,6 @@ Education: Concepteur Développeur Logiciel (Bac+3, OpenClassrooms) · Master Ex
 
 ### GitHub Analytics
 
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=hNnicolas&show_icons=true&hide_border=true&count_private=true&include_all_commits=true&bg_color=050816&title_color=29E0C5&icon_color=287BFF&text_color=C9D1D9&ring_color=773BFA" alt="Nicolas's GitHub statistics" />
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=hNnicolas&layout=compact&langs_count=8&hide_border=true&bg_color=050816&title_color=29E0C5&text_color=C9D1D9" alt="Most used programming languages" />
-
 <img width="75%" src="https://streak-stats.demolab.com?user=hNnicolas&hide_border=true&background=050816&ring=287BFF&fire=773BFA&currStreakLabel=29E0C5&sideLabels=C9D1D9&dates=8B949E&currStreakNum=FFFFFF&sideNums=FFFFFF" alt="GitHub contribution streak" />
 
 ---
