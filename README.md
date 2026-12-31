@@ -17,6 +17,18 @@ I help businesses save time on repetitive work, and turn ideas into fast, reliab
 
 ---
 
+### What I'm building: StayPDF
+
+I got tired of landing on a paywall every time I needed to sign or compress a PDF, so I built my own editor.
+
+[**StayPDF**](https://staypdf.vercel.app) is free, open source and runs in your browser. Fix a typo in the document's own font, sign, merge, compress, scan a paper or convert to Word. Your files never leave your device, and it works offline once a tool has been used.
+
+React · TypeScript · Rust · WebAssembly · 9 languages
+
+[**Try it**](https://staypdf.vercel.app) · [**See the code**](https://github.com/hNnicolas/staypdf) · [**Report a bug or suggest an idea**](https://github.com/hNnicolas/staypdf/issues)
+
+If it saves you some time, a ⭐ helps other people find it.
+
 ### About
 
 This year I automated a task that used to take a full week. It now takes a few hours. That's the part of the job I like most: finding what slows a team down and building the tool that fixes it.
@@ -25,14 +37,7 @@ I didn't start in tech. I spent nearly 14 years at Mariage Frères, then worked 
 
 Today I run **NUVORA**, I'm a fullstack & AI integration developer at Pause-Com, and I'm doing a Master's in software engineering (AI integration track) at Ynov Campus.
 
-### What NUVORA builds
-
-| Practice | Promise | What it covers |
-|---|---|---|
-| **AI & Automation** | *Make your business work smarter.* | Process automation, AI agents, OpenAI & Mistral integration, CRM, WhatsApp, Instagram and email automation, n8n, APIs |
-| **Web & Software** | *Digital products built for performance.* | Websites, web & mobile apps, SaaS platforms, APIs, business dashboards |
-| **Digital Products** | *From idea to scalable product.* | SaaS design, MVPs, custom business tools, B2B solutions, rapid prototyping |
-| **Creative & 3D** | *Create experiences beyond the ordinary.* | Three.js, WebGL, React Three Fiber, product configurators, immersive experiences |
+With NUVORA, I build AI automations, web and mobile apps, and 3D experiences for businesses. [See what we do →](https://nuvora-studio.fr)
 
 ### A few results
 
